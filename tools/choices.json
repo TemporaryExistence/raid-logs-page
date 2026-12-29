@@ -1,0 +1,31 @@
+{
+ "about": "What the editor may choose from. The page, the edit function and the checks read these lists.",
+ "chart": {
+  "gaps": "a list: what to do, the others and the top 25 beside it",
+  "two-dots": "two dots on one line: the others and the top 25",
+  "bars": "bars",
+  "histogram": "how often each value occurs",
+  "area": "a line over time with its surface",
+  "strip": "marks along the length of a fight",
+  "stack": "one bar in parts",
+  "waterfall": "steps from one number to another",
+  "dot-table": "a table with a dot for each share",
+  "curve": "a rising line",
+  "heat": "a table colored by its values",
+  "table": "a plain table",
+  "number": "one large number"
+ },
+ "size": {
+  "third": "a third of the width",
+  "half": "half the width",
+  "full": "the whole width"
+ },
+ "color": {
+  "blue": "",
+  "green": "",
+  "amber": "",
+  "red": "",
+  "violet": "",
+  "grey": ""
+ }
+}
